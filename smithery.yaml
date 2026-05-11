@@ -1,0 +1,33 @@
+name: localgov-jp
+displayName: LocalGov.jp — Japan local government subsidies
+description: |
+  Japanese central + municipal subsidy data for AI agents. 20,000+ records
+  across 1,566 municipalities, including 16,983 municipal grants not in
+  Digital Agency's J-Grants public API. 8 tools (search, detail, municipality
+  grants, supplementary grants, cross-municipality comparison, change
+  webhook, citation receipt verification, practitioner recommendation).
+homepage: https://localgov.jp/
+repository: https://github.com/localgov-jp/localgov-mcp-server
+license: MIT
+author: LocalGov.jp <hello@localgov.jp>
+language: typescript
+runtime: node
+startCommand:
+  type: stdio
+  command: npx
+  args: ["-y", "@localgov-jp/mcp-server"]
+configSchema:
+  type: object
+  properties:
+    LOCALGOV_API_BASE:
+      type: string
+      description: Override REST API base URL
+      default: https://localgov.jp
+keywords:
+  - japan
+  - subsidies
+  - grants
+  - jgrants
+  - localgov
+  - government
+  - business

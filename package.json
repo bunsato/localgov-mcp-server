@@ -1,0 +1,47 @@
+{
+  "name": "@localgov-jp/mcp-server",
+  "version": "0.2.0",
+  "description": "MCP server for LocalGov.jp — Japanese local government subsidy data for AI agents (8 tools incl. find_practitioner).",
+  "type": "module",
+  "bin": {
+    "localgov-mcp": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.mjs",
+    "dev": "tsx src/index.ts",
+    "test": "vitest run"
+  },
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "japan",
+    "subsidies",
+    "grants",
+    "jgrants",
+    "localgov"
+  ],
+  "homepage": "https://localgov.jp/",
+  "repository": "https://github.com/localgov-jp/localgov-mcp-server",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
